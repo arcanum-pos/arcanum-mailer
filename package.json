@@ -32,6 +32,6 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.13",
-    "hono": "^4.13.28"
+    "hono": "^5.0.6"
   }
 }
